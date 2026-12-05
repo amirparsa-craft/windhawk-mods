@@ -4,7 +4,7 @@
 // @description Replaces the native Windows taskbar battery percentage with a decimal value
 // @version 1.2.0
 // @author Amirparsa Craft
-// @github https://github.com/LoneFaizaan
+// @github https://github.com/amirparsa-craft
 // @homepage https://github.com/LoneFaizaan/battery-icon-customizer
 // @license GPL-3.0
 // @include explorer.exe
